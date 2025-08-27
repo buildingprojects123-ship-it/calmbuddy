@@ -1,0 +1,58 @@
+/* Font smoothing for headings and body */
+html {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Make all cards and sections transition smoothly */
+.card, .section, .rounded-2xl, .rounded-3xl {
+  transition: box-shadow 0.2s, background 0.2s, border-color 0.2s;
+}
+
+/* Button hover effect */
+button, a {
+  transition: background 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Remove tap highlight on mobile */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Custom scrollbar for dark mode */
+body.dark ::-webkit-scrollbar {
+  width: 8px;
+  background: #101826;
+}
+body.dark ::-webkit-scrollbar-thumb {
+  background: #14b8a6;
+  border-radius: 8px;
+}
+
+/* Custom scrollbar for light mode */
+body ::-webkit-scrollbar {
+  width: 8px;
+  background: #e6fff2;
+}
+body ::-webkit-scrollbar-thumb {
+  background: #14b8a6;
+  border-radius: 8px;
+}
+
+/* Subtle shadow for cards */
+.card, .rounded-2xl, .rounded-3xl {
+  box-shadow: 0 4px 24px 0 rgba(16,185,129,0.10);
+}
+
+/* Responsive section padding */
+.section {
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem;
+}
+@media (max-width: 640px) {
+  .section {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+}
